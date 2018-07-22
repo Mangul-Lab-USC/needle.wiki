@@ -20,6 +20,6 @@ Run needle by a single command
 ./needle.sh toy.example.bam toy.example
 ```
 
-Find needle analysis in `toy.example` directory. Learn more about ROP output here
+Find needle analysis in `toy.example` directory. Learn more about Needle output [here](https://github.com/smangul1/needle/wiki/Needle-output-details)
 
 
