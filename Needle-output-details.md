@@ -9,7 +9,7 @@ toy.example.virus.megahit.contigs.fa
 toy.example.protozoa.megahit.contigs.fa
 ```
 
-# Files with coverage information. 
+## Files with coverage information
 
 One can use this file to plot the coverage plots.
 
@@ -28,6 +28,15 @@ toy.example.megahit.contigs.protozoa.cov
 toy.example.megahit.contigs.virus.cov
 ```
 
+## Microbial contigs mapped to microbial reference genomes
+
+One can use this to infer differences between the donor contigs and microbial reference genomes. Such differences can correspond to  structural variants
+
+```
+toy.example.fungi.megahit.contigs.SV.bam     
+toy.example.virus.megahit.contigs.SV.bam
+toy.example.protozoa.megahit.contigs.SV.bam
+```
 
 
 
@@ -77,4 +86,15 @@ toy.example.virus.megahit.contigs.fa.sa
 toy.example.virus.megahit.contigs.human.bam
 toy.example.virus.megahit.contigs.human.txt
 toy.example.virus.megahit.contigs.SV.bam
+```
+
+
+# Additional files
+
+## Contigs which map to human. These contigs are filtered out
+
+```
+toy.example.fungi.megahit.contigs.human.txt
+toy.example.protozoa.megahit.contigs.human.txt
+toy.example.virus.megahit.contigs.human.txt
 ```
