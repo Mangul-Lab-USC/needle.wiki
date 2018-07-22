@@ -38,7 +38,7 @@ toy.example.virus.megahit.contigs.SV.bam
 toy.example.protozoa.megahit.contigs.SV.bam
 ```
 
-
+# Typical output 
 
 This is output for the toy example, which is distributed with the tool.
 
