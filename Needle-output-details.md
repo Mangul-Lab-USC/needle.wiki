@@ -9,13 +9,29 @@ toy.example.virus.megahit.contigs.fa
 toy.example.protozoa.megahit.contigs.fa
 ```
 
-* files with coverage information. One can use this file to plot the coverage plots
-* 
-six directories corresponding to six steps of the ROP analysis of the unmapped reads. Additionally, it contains two directories corresponding to optional modules to characterize the mapped reads.
+# Files with coverage information. 
 
-This is the typical output of the ROP pipelineewer
+One can use this file to plot the coverage plots.
 
-This is output for the toy example, which is distribuited with the tool.
+Coverage files based only on uniquely mapped reads
+
+```
+toy.example.megahit.contigs.fungi.uniq.cov
+toy.example.megahit.contigs.protozoa.uniq.cov
+toy.example.megahit.contigs.virus.uniq.cov
+```
+Coverage from both uniqelly mapped reads and multi-mapped reads (e.g. reads mapped to multiple viral strains)
+
+```
+toy.example.megahit.contigs.fungi.cov
+toy.example.megahit.contigs.protozoa.cov
+toy.example.megahit.contigs.virus.cov
+```
+
+
+
+
+This is output for the toy example, which is distributed with the tool.
 
 ```
 toy.example.fungi.fastq
