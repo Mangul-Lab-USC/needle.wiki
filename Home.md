@@ -6,7 +6,7 @@ Needle (full name: Needle in a haystack) combines alignment and assembly for com
 Download needle
 
 ```
-git clone git@github.com:smangul1/needle.git
+git clone https://github.com/smangul1/needle.git
 ```
 
 Install needle and download necessary references
