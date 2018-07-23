@@ -1,7 +1,7 @@
 ![](https://github.com/smangul1/needle/blob/master/Needle.logo.png)
 
 # Quick Start
-Needle combines alignment and assembly for more comprehensive microbiome profiling on the strain level. Needle first identifies candidate microbial reads and assemble those into contigs. Mapping contigs onto the reference allow one to identify individual specific strains and corresponding structural variants.  
+Needle (full name: Needle in a haystack) combines alignment and assembly for comprehensive virome, mycobiome, and  eukaryome profiling of on the strain level. Needle first identifies candidate microbial reads and assemble those into contigs. Mapping contigs onto the reference allow one to identify individual specific strains and corresponding structural variants.  
 
 Download needle
 
