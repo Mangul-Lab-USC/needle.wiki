@@ -17,9 +17,14 @@ cd needle
 ```
 
 Run needle by a single command
+- for BAM file
 
 ```
 ./needle.sh toy.example.bam toy.example
+```
+- or FASTQ file
+```
+./needle.sh -fastq toy.example.fastq toy.example
 ```
 
 Find needle analysis in `toy.example` directory. Learn more about Needle output [here](https://github.com/smangul1/needle/wiki/Needle-output-details)
